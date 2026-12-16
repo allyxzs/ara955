@@ -1,0 +1,11 @@
+{
+  "neuronios": 128,
+  "passos": 500,
+  "limiar": 1.0,
+  "vazamento": 0.85,
+  "peso": 0.45,
+  "taxa_entrada": 0.12,
+  "seed": 42,
+  "energia_pj_spike": 25,
+  "energia_pj_denso": 100
+}
