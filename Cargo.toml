@@ -1,0 +1,18 @@
+[package]
+name = "ara955"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 955 Chips Neuromórficos — rede spiking de brinquedo (integra-e-dispara), energia por spike simulada e rotulada, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara955"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara955"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
